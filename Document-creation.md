@@ -8,11 +8,28 @@ Therefore each tenant has to provide at least _thymleaf templates_ for
 - comparision between automatic inital tailoring and current state of tailioring
 - compliance matrix
 
+In addition, templates are treated as catalog version specific, so they must be stored in a directory with the same name as the catalog version.
+
 ## Template naming conventions
 To create the documents, you need to follow naming conventions.
-In addition, templates are treated as catalog version specific, so they must be stored in a directory with the same name as the catalog version.
 
 ### Base requirements catalog
 The base requirements catalog contains all possible requirements with all restrictions and selection criteria.
 The file has to be named 
 > basecatalog.html
+
+### Tailoring requirements catalog
+> tailoringcatalog.html
+
+### Tailoring diff document
+> comparision.html
+
+### Compliance matrix
+> cm.html
+
+### Base DRD catalog
+> basedrd.html
+
+### DRD (optional)
+> drd.html
+
