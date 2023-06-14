@@ -11,6 +11,7 @@ Interfaces that have to be implemented by a tenant are annotated with
 ### DocumentService
 Interface for providing generated document files of base catalogs.
 
+An implemenation example can be found at https://github.com/tailoringexpert/demo/main/tailoringexpert-demo-core/src/main/java/eu/tailoringexpert/demo/catalog/DemoDocumentService.java
 
 ## requirement
 ![alternative text](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/tailoringexpert/plattform/develop/src/site/arc42/plantuml/core/requirement/TenantInterfaces.plantuml "requirement tenant interfaces")
@@ -27,6 +28,7 @@ Interface for providing data given in tenant screeningsheet.
 
 ### SelectionVectorProvider
 Interface for calculating a selectionvector based on provided parameters.
+An implemenation example can be found at https://github.com/tailoringexpert/demo/blob/develop/tailoringexpert-demo-core/src/main/java/eu/tailoringexpert/demo/screeningsheet/DemoSelectionVectorProvider.java
 
 ## tailoring
 ![alternative text](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/tailoringexpert/plattform/develop/src/site/arc42/plantuml/core/tailoring/TenantInterfaces.plantuml "screebingsheet tenant interfaces")
