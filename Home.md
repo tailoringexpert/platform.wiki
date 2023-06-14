@@ -1,0 +1,1 @@
+Tailoringexpert is a multi tenant plattform to create easily, fast and reproduceable requirement documentation based on a general requirement catalog on a limited set of parameters, which characterize the specific project. 
