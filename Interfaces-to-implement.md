@@ -2,7 +2,7 @@ Interfaces that have to be implemented by a tenant are annotated with
 > @TenantInterface
 
 ## Overview
-![alternative text](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/tailoringexpert/plattform/tenant_interface_diagrams/src/site/arc42/plantuml/core/TenantInterfaces.plantuml "platform tenant interfaces")
+![alternative text](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/tailoringexpert/plattform/feature/tenant_interface_diagrams/src/site/arc42/plantuml/core/TenantInterfaces.plantuml "platform tenant interfaces")
 
 ## catalog
 
