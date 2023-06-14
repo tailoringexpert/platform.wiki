@@ -50,7 +50,28 @@ A DRD is defined by its number. This is important, because the information will 
 }
 ```
 
+## Logo
 
+### json
+
+#### Schema
+```json
+```
+#### Example
+```json
+```
+
+
+## Reference
+
+### json
+
+#### Schema
+```json
+```
+#### Example
+```json
+```
 
 ## Complete Schema
 ```json
