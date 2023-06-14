@@ -1,25 +1,35 @@
 Interfaces that have to be implemented by a tenant are annotated with
 > @TenantInterface
 
-## eu.tailoringexpert.catalog
+## Overview
+![alternative text](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/tailoringexpert/plattform/tenant_interface_diagrams/src/site/arc42/plantuml/core/TenantInterfaces.plantuml "platform tenant interfaces")
 
-## CatalogService
-This interface is used for management of base requirement catalogs of a tenant
+## catalog
 
-## DocumentService
+![alternative text](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/tailoringexpert/plattform/tenant_interface_diagrams/src/site/arc42/plantuml/core/catalog/TenantInterfaces.plantuml "catalog tenant interfaces")
+
+### DocumentService
 Interface for providing generated document files of base catalogs.
 
 
-## eu.tailoringexpert.tailoring
+## requirement
+![alternative text](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/tailoringexpert/plattform/tenant_interface_diagrams/src/site/arc42/plantuml/core/requirement/TenantInterfaces.plantuml "requirement tenant interfaces")
 
 ### RequirementModifiablePredicate
 Predicate to indicate that a tailoring requirement is modifable. This means deletable and editable.
+
+
+## screeningsheet
+![alternative text](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/tailoringexpert/plattform/tenant_interface_diagrams/src/site/arc42/plantuml/core/screeningsheet/TenantInterfaces.plantuml "screebingsheet tenant interfaces")
 
 ### ScreeningSheetParameterProvider
 Interface for providing data given in tenant screeningsheet.
 
 ### SelectionVectorProvider
 Interface for calculating a selectionvector based on provided parameters.
+
+## tailoring
+![alternative text](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/tailoringexpert/plattform/tenant_interface_diagrams/src/site/arc42/plantuml/core/tailoring/TenantInterfaces.plantuml "screebingsheet tenant interfaces")
 
 ### DocumentService
 Interface for providing generated document files of tailorings.
